@@ -10,3 +10,5 @@ const fizzbuzz = (num) => {
 }
 
 fizzbuzz(25);
+fizzbuzz(100);
+fizzbuzz(3);
